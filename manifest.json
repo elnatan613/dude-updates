@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "issuedAtMs": 1798668144031,
+  "packageName": "com.elnatan.dude",
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "minSdk": 28,
+  "sha256": "f413e3b3df3a49fbfaa5aeb1f65e0cd2e4fdb7374928b856dcc2a08fee015662",
+  "sizeBytes": 34502442,
+  "signerSha256": "313be4e33750292c4cc3e2fe724f6eaaf1cd86c066daa3f969576fbd616c3d4a",
+  "file": "dude-1.apk",
+  "notesHe": "גרסת בדיקה עם רובוט מדומה"
+}
