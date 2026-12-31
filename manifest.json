@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "issuedAtMs": 1798703104592,
+  "issuedAtMs": 1798738403938,
   "packageName": "com.elnatan.dude",
-  "versionCode": 4,
-  "versionName": "0.4.0",
+  "versionCode": 5,
+  "versionName": "0.5.0",
   "minSdk": 28,
-  "sha256": "02b4aa7bfb32eedcd3a39c1486545dc7ecfeb26e19c544655efa77b3e449b47a",
+  "sha256": "62b1e611d4007b1f8960d01413536bb25e65f6007d1a29fe541e88a6b965c026",
   "sizeBytes": 34551598,
   "signerSha256": "313be4e33750292c4cc3e2fe724f6eaaf1cd86c066daa3f969576fbd616c3d4a",
-  "file": "dude-4.apk",
-  "notesHe": "כיבוי בלחיצה אחת, בלי חלון אישור. היומן מראה מי הדליק ואיך זה נגמר."
+  "file": "dude-5.apk",
+  "notesHe": "אזהרה בשחזור הגדרות הרובוט, והודעה ברורה כש־Tuya לא מקבלת שינוי הגדרה."
 }
