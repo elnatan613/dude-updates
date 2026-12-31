@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "issuedAtMs": 1798699586959,
+  "issuedAtMs": 1798703104592,
   "packageName": "com.elnatan.dude",
-  "versionCode": 3,
-  "versionName": "0.3.0",
+  "versionCode": 4,
+  "versionName": "0.4.0",
   "minSdk": 28,
-  "sha256": "c65337471ebbbbe775af795f091d8cd7dff8060a3b7d820b76f5e583b458d9b1",
-  "sizeBytes": 34567982,
+  "sha256": "02b4aa7bfb32eedcd3a39c1486545dc7ecfeb26e19c544655efa77b3e449b47a",
+  "sizeBytes": 34551598,
   "signerSha256": "313be4e33750292c4cc3e2fe724f6eaaf1cd86c066daa3f969576fbd616c3d4a",
-  "file": "dude-3.apk",
-  "notesHe": "כיבוי אוטומטי אחרי הדלקה מהכפתור ברובוט. אנימציות חדשות להדלקה ולהגדרות. בלי שמות בראש המסך."
+  "file": "dude-4.apk",
+  "notesHe": "כיבוי בלחיצה אחת, בלי חלון אישור. היומן מראה מי הדליק ואיך זה נגמר."
 }
