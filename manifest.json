@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "issuedAtMs": 1798738403938,
+  "issuedAtMs": 1798739670080,
   "packageName": "com.elnatan.dude",
-  "versionCode": 5,
-  "versionName": "0.5.0",
+  "versionCode": 6,
+  "versionName": "0.6.0",
   "minSdk": 28,
-  "sha256": "62b1e611d4007b1f8960d01413536bb25e65f6007d1a29fe541e88a6b965c026",
-  "sizeBytes": 34551598,
+  "sha256": "0b12c5a130118b9de2a50aedcccb9806125fe5408315b6b46a276274aa4ae847",
+  "sizeBytes": 34567982,
   "signerSha256": "313be4e33750292c4cc3e2fe724f6eaaf1cd86c066daa3f969576fbd616c3d4a",
-  "file": "dude-5.apk",
-  "notesHe": "אזהרה בשחזור הגדרות הרובוט, והודעה ברורה כש־Tuya לא מקבלת שינוי הגדרה."
+  "file": "dude-6.apk",
+  "notesHe": "מסך הגדרות הרובוט החדש: מתגים ופסים במקום קודים."
 }
