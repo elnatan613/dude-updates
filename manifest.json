@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "issuedAtMs": 1798668144031,
+  "issuedAtMs": 1798697651056,
   "packageName": "com.elnatan.dude",
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.2.0",
   "minSdk": 28,
-  "sha256": "f413e3b3df3a49fbfaa5aeb1f65e0cd2e4fdb7374928b856dcc2a08fee015662",
-  "sizeBytes": 34502442,
+  "sha256": "440298f95bb7ddadd5bfb3e041c0e772df18b5617d3bb4ea96a6bd56435c7e03",
+  "sizeBytes": 34518826,
   "signerSha256": "313be4e33750292c4cc3e2fe724f6eaaf1cd86c066daa3f969576fbd616c3d4a",
-  "file": "dude-1.apk",
-  "notesHe": "גרסת בדיקה עם רובוט מדומה"
+  "file": "dude-2.apk",
+  "notesHe": "רובוט אמיתי. לחיצה מראה מיד שהתקבלה, הודעת \"אין עדכונים\" נסגרת לבד, המסך כבר לא מהבהב, מסך הגדרות לחברים, והאפליקציה נפתחת על המצב האחרון."
 }
